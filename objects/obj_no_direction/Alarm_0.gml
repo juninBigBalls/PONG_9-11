@@ -1,0 +1,1 @@
+speed = vel_da_bola;

@@ -1,0 +1,1 @@
+global.gols_max += 1;
