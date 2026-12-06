@@ -8,7 +8,7 @@ move_bounce_solid(true);
 sprite_index = spr_helicoptero;
 
 //aumentando a velocidade ao quicar
-global.vel_da_bola *= 1.10;
+global.vel_da_bola *= global.vel_collision;
 
 //parando audio para que ele nao fique se repetindo
 
